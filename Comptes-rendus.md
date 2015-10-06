@@ -1,8 +1,8 @@
-# Réunion #0
-Prendre des notes: bien.
+# Réunion #0 - 6/10
+Prendre des notes : bien.
 
 ### Répartition du travail
-* **code:** Raphaël, Pijus, Etienne
-* **Génération et animation de foules:** Johanna, Dimitri, Hubert
+* **code:** Etienne, Pijus, Raphaël
+* **Génération et animation de foules:** Dimitri, Hubert, Johanna
 * **Génération de Terrain:** Guillaume, Maria
-* **Génération de ville, architecture:** Octave, Benjamin, Maria
+* **Génération de ville, architecture:** Benjamin, Maria, Octave
