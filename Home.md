@@ -3,6 +3,8 @@ Welcome !
 
 This wiki will be the **central place** for finding informations about this project. The objective is that anybody could participate in the project only with reading this wiki. Thus, everything (code documentation, how-to's, ...) must be written here.
 
+The global organisation of this git repository is described [[here|Repository-organisation]].
+
 ## Useful links
 * [Blender 3D](https://www.blender.org/)
 * [Python](https://www.python.org/)
