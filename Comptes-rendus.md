@@ -9,7 +9,7 @@ Prendre des notes : bien.
 
 # Réunion #1 - 8/10
 
-### Consignes d'utilisation de git
+### Consignes d'utilisation de git (cf [[Repository organisation|Repository-organisation]])
 * Les ajouts doivent être labelisés
 * Toujours faire un pull avant de modifier les fichier du git
 * Ne jamais modifier la branche master car tous ce qui est dessus doit être stable
