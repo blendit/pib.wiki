@@ -1,6 +1,11 @@
 # PIB
 Welcome !
 
+This the repository is the central repo for the blend'it project. It centralizes all informations about the project: website, general wiki, administrative proposal ...
+
+The project is divided in several repositories, one for each subproject, containing precise informations about these subprojects. List of repositories:
+* pib (you are here)
+
 This wiki will be the **central place** for finding informations about this project. The objective is that anybody could participate in the project only with reading this wiki. Thus, everything (code documentation, how-to's, ...) must be written here.
 
 The global organisation of this git repository is described [[here|Repository-organisation]].
