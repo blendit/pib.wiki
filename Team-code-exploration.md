@@ -8,3 +8,6 @@ Oh, and I found this too: http://blenderartists.org/forum/showthread.php?372283-
 
 Graphical interface:
 * http://wiki.blender.org/index.php/Dev:2.5/Py/Scripts/Cookbook/Code_snippets/Interface#Panels_and_buttons
+
+Curves:
+* http://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Curve/Simple_curves
