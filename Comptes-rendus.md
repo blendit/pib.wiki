@@ -39,20 +39,20 @@ Prendre des notes : bien.
 
 # Réunion #3 - 22/10
 * Travail sur la foule : deux types de mouvements (automates cellulaires, trajectoire avec un minimum d'énergie). 
-** (Victor) Automates cellulaires : un individu à une trajectoire, et ensuite il essaie de coller par rapport aux cases qui peuvent être vides/murs/personne. Des fois paramètres d'exclusion. Trajectoire précalculée selon champ de vecteurs -> beaucoup de précalcul ? Pas retenu
-** (Dimitri) Idée, chaque personne à un but, et veut y arriver en dépensant un minimum d'énergie. Approche : précalcul petit sur un dt, puis ensuite grosse approximation sur le reste du chemin pour avoir quand même une idée de ce qu'il se passe. Gestion de la collision aussi. Complexité linéaire ? A voir, pas forcément le premier problème. Implémentation du graphe ?
-** Questions : pour le moment, deux types de foules à modéliser facilement (foule normale, issues de secours). Mais émeute plus difficile. Foule immobiles dans un stade, non ?
-** Objectif : pseudocode, caler des animations (personne par rapport à sa trajectoire, etc)
++ (Victor) Automates cellulaires : un individu à une trajectoire, et ensuite il essaie de coller par rapport aux cases qui peuvent être vides/murs/personne. Des fois paramètres d'exclusion. Trajectoire précalculée selon champ de vecteurs -> beaucoup de précalcul ? Pas retenu
++ (Dimitri) Idée, chaque personne à un but, et veut y arriver en dépensant un minimum d'énergie. Approche : précalcul petit sur un dt, puis ensuite grosse approximation sur le reste du chemin pour avoir quand même une idée de ce qu'il se passe. Gestion de la collision aussi. Complexité linéaire ? A voir, pas forcément le premier problème. Implémentation du graphe ?
++ Questions : pour le moment, deux types de foules à modéliser facilement (foule normale, issues de secours). Mais émeute plus difficile. Foule immobiles dans un stade, non ?
++ Objectif : pseudocode, caler des animations (personne par rapport à sa trajectoire, etc)
 
 * Travail sur l'environnement : 
-** (Guillaume) Paysage en entier (par échelle décroissante). Base : paysage, puis résolution/interaction. Génération de relief aussi. Ville : route, rue, morceaux pour les bâtiments. Problème : pas grand chose pour la petite échelle, mais on peut prendre des modèles
-** (Octave) Réseau routier à base de champs de tenseurs ?
-** Comment faire le rendu ? Problème des détails à grande distance trop coûteux ?
-** Objectif : préciser les papiers
++ (Guillaume) Paysage en entier (par échelle décroissante). Base : paysage, puis résolution/interaction. Génération de relief aussi. Ville : route, rue, morceaux pour les bâtiments. Problème : pas grand chose pour la petite échelle, mais on peut prendre des modèles
++ (Octave) Réseau routier à base de champs de tenseurs ?
++ Comment faire le rendu ? Problème des détails à grande distance trop coûteux ?
++ Objectif : préciser les papiers
 
 * Codage
-** Objectif : slides, pour comment tout implémenter dans Blender. Orienté Objet ?
-** Objectif : Regarder les courbes dans blender
++ Objectif : slides, pour comment tout implémenter dans Blender. Orienté Objet ?
++ Objectif : Regarder les courbes dans blender
 
 
 A la rentrée : on se retrouve pour 2h, et après on commence à coder.
