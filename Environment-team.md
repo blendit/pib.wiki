@@ -70,3 +70,10 @@ The following paper collects many references:
 Smelik R. M., Tutenel T., Bidarra R., Beneš B.:
 A Survey on Procedural Modelling for Virtual Worlds.
 *Computer Graphics Forum 33*, 6 (2014), 31–50.
+
+##Octave
+[MPB05](jmarvie.free.fr/Publis/2005_TVC/tvc2005.pdf)
+Jean-Eudes Marvie, Julien Perret, Kadi Bouatouch  :
+The FL-system: a functional L-system for procedural geometric modeling.
+*The Visual Computer*
+June 2005, Volume 21, Issue 5, pp 329-339 
