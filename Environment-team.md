@@ -73,7 +73,7 @@ A Survey on Procedural Modelling for Virtual Worlds.
 
 ##Octave
 [MPB05](jmarvie.free.fr/Publis/2005_TVC/tvc2005.pdf)
-Jean-Eudes Marvie, Julien Perret, Kadi Bouatouch  :
+Marvie J.-E., Perret J., Bouatouch K. :
 The FL-system: a functional L-system for procedural geometric modeling.
 *The Visual Computer*
 June 2005, Volume 21, Issue 5, pp 329-339 
