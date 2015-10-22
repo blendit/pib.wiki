@@ -20,7 +20,7 @@ Prendre des notes : bien.
 
 # Réunion #2 - 15/10
 
-### Distribution des work package.
+### Distribution des work packages.
 * **WPQ:** communication (projet open source): _Raphaël_, Etienne, Johanna.
 * **WP1:** Blender core qui s'occupe du code blender: _Etienne_, Pijus, Raphaël.
 * **WP2:** bibliographie foule: _Johanna_, Dimitri, Victor.
