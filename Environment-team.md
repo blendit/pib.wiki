@@ -72,7 +72,7 @@ A Survey on Procedural Modelling for Virtual Worlds.
 *Computer Graphics Forum 33*, 6 (2014), 31–50.
 
 ##Octave
-[MPB05](https://jmarvie.free.fr/Publis/2005_TVC/tvc2005.pdf)
+[MPB05](http://jmarvie.free.fr/Publis/2005_TVC/tvc2005.pdf)
 Marvie J.-E., Perret J., Bouatouch K. :
 The FL-system: a functional L-system for procedural geometric modeling.
 *The Visual Computer*
