@@ -15,6 +15,7 @@ The global organisation of this git repository is described [[here|Repository-or
 * [Python](https://www.python.org/)
 * [A python tutorial (fr)](https://openclassrooms.com/courses/apprenez-a-programmer-en-python)
 * [useful tools for python (fr)](http://sametmax.com/outils-autour-de-python/)
+* Code conventions [full (en)](https://www.python.org/dev/peps/pep-0008/) [short (fr)](http://sametmax.com/le-pep8-en-resume/)
 * Tests in python: [1](http://sametmax.com/un-gros-guide-bien-gras-sur-les-tests-unitaires-en-python-partie-1/) [2](http://sametmax.com/un-gros-guide-bien-gras-sur-les-tests-unitaires-en-python-partie-2/) [3](http://sametmax.com/un-gros-guide-bien-gras-sur-les-tests-unitaires-en-python-partie-2/)
 * [git](http://www.git-scm.com/)
 * [A git tutorial (fr)](https://openclassrooms.com/courses/gerer-son-code-avec-git-et-github)
