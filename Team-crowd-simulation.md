@@ -1,12 +1,15 @@
 ## Overview
 
-To diffent types of crowd wil be generated
+To different types of crowd will be generated
  * Moving crowds using a strategy of minimization of the energy of the walker. 
  * Motionless crowds
  
 ## Moving crowds
 
 For moving crowds, the idea is to use the least effort approach given in this page: http://gamma.cs.unc.edu/PLE/pubs/PLE.pdf.
+
+* Environment: /!\ graph generation.
+* Objective generation: Some interest points and probability for the crowd to go to them (baking: clic -> assign objectives). Possibility to modify the objectives after the baking.
 
 # References
 
