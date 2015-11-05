@@ -9,3 +9,6 @@ To diffent types of crowd wil be generated
 
 
 # References
+
+* [GCCDLM](http://gamma.cs.unc.edu/PLE/pubs/PLE.pdf) Guy S. J., Chhugani J., Curtis S., Dubey P., Lin M., Manocha D., PLEdestrians: a least-effort approach to crowd simulation, _Proceedings of the 2010 ACM SIGGRAPH/Eurographics Symposium on Computer Animation_, (2010).
+* [VGLM](http://gamma.cs.unc.edu/ORCA/publications/ORCA.pdf) Van den Berg J., Guy S. J., Lin M. C., and Manocha D.: Reciprocal n-body collision avoidance, _Proc. Intl. Symposium on Robotics Research_, (2009). 
