@@ -77,3 +77,10 @@ Marvie J.-E., Perret J., Bouatouch K. :
 The FL-system: a functional L-system for procedural geometric modeling.
 *The Visual Computer*
 June 2005, Volume 21, Issue 5, pp 329-339 
+
+
+[BPPS99](http://algorithmicbotany.org/papers/arrange.i3d1999.pdf)
+Bernheim Brush AJ, Power JL, Prusinkiewicz P, Salesin DH :
+Interactive Arrangement of Botanical L-System Models
+*Proceedings of the symposium on interactive 3D graphics*
+1999, pp 175–182
