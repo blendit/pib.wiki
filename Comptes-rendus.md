@@ -85,3 +85,25 @@ Compte-rendu :
 * GUI : idem
 
 * Démonstrateur
+
+**Choix biblio foule** : choix d'un article pour bouger des foules sur des principes du moindre effort (résultats ont l'air bien). Quelle surface on met ? Il faut faire un maillage dans endroits disponibles, puis on peut faire des zones interdites. 
+Algo : pour chaque bonhomme, trouver les vecteurs vitesse possibles pour éviter les gens et les obstacles (pour cela, il considère les vecteurs vitesse possible des autres). Puis on tente de minimiser une fonction un peu plus globale. Pour éviter les collisions : intersection d'hyperplans. Gestion de l'objectif (destination finale) : pas trop abordé dans l'article, ça dépend des types de foules (plusieurs lieux avec des probabilités ? comme ça on peut définir des espèce de points d'intérêts en augmentant plus ou moins les probas). 
+  * Passage à l'échelle de ce type d'algorithme ? Surtout quand on est loin par exemple ?
+  * On pense plutôt faire chaque personnage qui a son propre objectif. Chemin sous forme d'ensemble de points. Transformation de cet ensemble de points en une courbe ? 
+  * Environnement : zone sur laquelle on peut aller. Graphe approximation qui permet de savoir vers où aller. 
+  * Difficultés : par exemple pentes, escaliers. (vitesse à définir dans chaque zone). On peut tenter des projections en 2D ? Symétrie des pentes ? Gestion de plusieurs niveaux ? L'algo gère les obstacles mais est assez peu détaillé. Problème d'approximation d'espace en un graphe à réfléchir ?
+  * Possible de coder dès la semaine prochaine normalement
+ 
+**Choix biblio env** :+1: 
+  * structures de données dans les papiers
+  * principe (STdB11) : 
+    + on commence par fixer (user) le fond du terrain, on ajoute montagnes/rivières/... Structure : arbre, dont les feuilles sont les objets, et les noeuds comment on modifie (la rivière creuse le terrain, la montagne s'efface progressivement avec des collines...). 
+    + Puis par exemple on rajoute une ville, et on gère l'interaction ville/rivière, ville/route, ... Interaction objet/objet, et l'user peut ajouter des interactions. Code générique, où on pré-rentre ensuite des interactions
+    + Niveaux : altitude, puis type de terrain, puis eau, réseau routier, etc
+    + Problème : surfaces implicites, comment on génère une route, un réseau routier, (routes dans un second temps)... 
+    + Génération de route : algo beaucoup plus fin à base de champ de vecteurs
+    + Interaction avec le générateur de foule ? Problème. Aplatir la ville ?
+    + But : refaire l'interface à plusieurs niveaux
+    + Source de modèles à récupérer ?
+
+**Présentation de Python ensuite**
