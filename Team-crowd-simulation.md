@@ -6,7 +6,7 @@ To diffent types of crowd wil be generated
  
 ## Moving crowds
 
-
+For moving crowds, the idea is to use the least effort approach given here(http://gamma.cs.unc.edu/PLE/pubs/PLE.pdf).
 
 # References
 
