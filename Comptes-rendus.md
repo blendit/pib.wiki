@@ -94,7 +94,7 @@ Algo : pour chaque bonhomme, trouver les vecteurs vitesse possibles pour éviter
   * Difficultés : par exemple pentes, escaliers. (vitesse à définir dans chaque zone). On peut tenter des projections en 2D ? Symétrie des pentes ? Gestion de plusieurs niveaux ? L'algo gère les obstacles mais est assez peu détaillé. Problème d'approximation d'espace en un graphe à réfléchir ?
   * Possible de coder dès la semaine prochaine normalement
  
-**Choix biblio env** :+1: 
+**Choix biblio env** : 
   * structures de données dans les papiers
   * principe (STdB11) : 
     + on commence par fixer (user) le fond du terrain, on ajoute montagnes/rivières/... Structure : arbre, dont les feuilles sont les objets, et les noeuds comment on modifie (la rivière creuse le terrain, la montagne s'efface progressivement avec des collines...). 
