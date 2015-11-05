@@ -56,3 +56,32 @@ Prendre des notes : bien.
 
 
 A la rentrée : on se retrouve pour 2h, et après on commence à coder.
+
+
+# Réunion #4 - 05/11
+
+Compte-rendu : 
+
+* Communication (à faire absolument dans deux semaines)
+  + expliquer les WP etc sur le site.
+  + contacts externes, pas trop de nouvelles pour le moment
+  + images de foules à ajouter sur le site
+
+* Blender Core : tout à l'air bien fait dans Blender pour coder Python, une console de débug permet de transformer une action souris et un code python. Préparation d'une présentation sur comment coder pour Blender.
+
+* Biblio foule : article choisi pour les mouvements, pseudocode en cours. 
+  + Animation d'un squelette qui marche avec une vitesse variable à la main dans Blender (VL)
+  + Expliquer pourquoi on a rejeté certains articles
+  + Pas de MakeHuman pour le moment, on laisse l'user fournir ses modèles
+  
+* Biblio environnemnet
+  + Plein de papiers sélectionnés car assez spécialisés. Génération incrémentale par niveaux. Pas encore de pseudocode. Possibilité de "mélanger" les papiers ?
+    * Architecture globale d'un environnement
+    * Terrain complet
+    * Ville
+
+* Codage foule et env : en attente des biblio respectives
+
+* GUI : idem
+
+* Démonstrateur
