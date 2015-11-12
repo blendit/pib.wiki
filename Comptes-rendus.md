@@ -109,7 +109,7 @@ Algo : pour chaque bonhomme, trouver les vecteurs vitesse possibles pour éviter
 **Présentation de Python ensuite**
 
 
-Réunion #5 - 12/11
+# Réunion #5 - 12/11
 
 * Comm' : éventuellement donner des motivations. Mettre sur les forums l'url du site
 * Blender Core : fin de vie, présentation tout à l'heure
