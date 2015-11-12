@@ -107,3 +107,19 @@ Algo : pour chaque bonhomme, trouver les vecteurs vitesse possibles pour éviter
     + Source de modèles à récupérer ?
 
 **Présentation de Python ensuite**
+
+
+Réunion #5 - 12/11
+
+* Comm' : éventuellement donner des motivations. Mettre sur les forums l'url du site
+* Blender Core : fin de vie, présentation tout à l'heure
+* Biblio Foule : Pas encore de pseudocode. Notion de performance ? Décomposition faite : 
+  + Graphe et quadrillage
+  + Minimum sur le graphe avec Dijkstra
+  + Champ de vitesse
+  + Zones et minimisation
+  + Animation de la marche ?
+* Biblio Environnement : étapes déjà découpées par les articles. Pas mal de dépendances pour la création du code (sauf villes ?)
+* Communication Foule/Env pour que les structures de données soient cohérentes
+* WP4/WP5/WP6/WP7 : rien pour le moment
+* WP8 : Ok aujourd'hui :D
