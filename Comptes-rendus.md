@@ -123,3 +123,16 @@ Algo : pour chaque bonhomme, trouver les vecteurs vitesse possibles pour éviter
 * Communication Foule/Env pour que les structures de données soient cohérentes
 * WP4/WP5/WP6/WP7 : rien pour le moment
 * WP8 : Ok aujourd'hui :D
+
+# Réunion #6 - 26/11
+
+Appel avec Eddy Caron:
+* Pour blender core, il faudrait laisser une trace écrite dans le rapport mi semestre
+* Biblio foule : il manque encore des choses concernant l'animation des personnages
+* Biblio environnement : finit (plutôt)
+* Pour le WP foule : diagramme des classes du code. Dimitri a commencé à coder le graphe. Architecture du code en discussion mais bien avancée. Approximation de l'espace par un graphe. On récupérera une classe environnement du groupe environnement, on ajoute un graphe sur celle-ci, puis classes individu et foule, qui sait gérer une liste d'individus et l'environnement pour gérer la foule.
+* Pour le WP environnement : tout début d'architecture. Une classe de base pour toutes les couches, puis une classe par couche. Générer la structure d'arbre pour les rendus pour la carte des hauteurs.
+* WP GUI : ràs. Il faudrait mettre du monde dessus ? Problème, Victor a peut être trop de travail à l'heure actuel sur le WP foule, on va attendre un peu. Rajouter qq'un dans le groupe GUI
+* WP Demo : Il faudrait réfléchir à un proto minimaliste.
+
+Objectifs à fixer ? Après la finalisation de l'architecture du code
