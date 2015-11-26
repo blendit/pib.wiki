@@ -136,3 +136,6 @@ Appel avec Eddy Caron:
 * WP Demo : Il faudrait réfléchir à un proto minimaliste.
 
 Objectifs à fixer ? Après la finalisation de l'architecture du code
+
+
+TODO IMPORTANT pour réunion #7 : il faut quoi, quand, comment pour le rapport de mi-je ne sais pas quoi ?
