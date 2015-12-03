@@ -139,3 +139,11 @@ Objectifs à fixer ? Après la finalisation de l'architecture du code
 
 
 TODO IMPORTANT pour réunion #7 : il faut quoi, quand, comment pour le rapport de mi-je ne sais pas quoi ?
+
+# Réunion #8 - 3/12
+
+* rapport : repartir de la proposal. Ajouter tout ce qui a été fait, et ce qui reste faire. Envoyé à un expert extérieur (ie espèce d'audit à mi-parcours). A mi-parcours, tout ce qui est et reste à faire doit être plus clair que la proposal. Ne pas dire qu'on a tout fait, mais qu'il reste des trucs à faire (et qu'ils seront faisable). L'évaluation finale prend en compte ce rapport de mi parcours, des notes de l'expert, des objectifs tenus, ... Pas plus de 20 pages. _**DEADLINE le 17/12.**_
+* blender core : terminé.
+* foule : classes sont codées. On sait pas faire les surfaces (sols et interdites). Besoin dans la classe environnement. Champs de vecteurs à faire (numpy ?). Côté animation des personnages : add-ons cassés par les MAJ, puis animation depuis le début. A définir : path, puis regarder rigify, et os ensuite ? Définition des structures. Liste de points vs couple centre et marge de déplacement ? A faire. Compliqué d'utiliser blender pour animer des personnages, déjà sur des surfaces planes.
+* environnement : pas grand chose de fait. 
+* gui/démo : rien du tout.
