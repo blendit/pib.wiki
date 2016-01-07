@@ -147,3 +147,13 @@ TODO IMPORTANT pour réunion #7 : il faut quoi, quand, comment pour le rapport d
 * foule : classes sont codées. On sait pas faire les surfaces (sols et interdites). Besoin dans la classe environnement. Champs de vecteurs à faire (numpy ?). Côté animation des personnages : add-ons cassés par les MAJ, puis animation depuis le début. A définir : path, puis regarder rigify, et os ensuite ? Définition des structures. Liste de points vs couple centre et marge de déplacement ? A faire. Compliqué d'utiliser blender pour animer des personnages, déjà sur des surfaces planes.
 * environnement : pas grand chose de fait. 
 * gui/démo : rien du tout.
+
+# Réunion #9 - 7/1
+* WP0 : rapport à ajouter sur le site ?
+* WP1 : ok, quelques tests unitaires rajoutés
+* WP2 : Victor et Pijus travaillent sur l'animation de personnages encore
+* WP3 : Fini ?
+* WP4 : Réfléchi à quoi faire, comment. Ajout de tests unitaires
+* WP5 : On a commencé à coder dans ~ toutes les directions. Echéance ? D'ici 3 semaines pour les features. Même si on peut les ajouter ensuite. Pas encore d'interface avec Blender.
+* WP6 : Rien
+* WP7 : Rien. Décider ce qu'on veut montrer durant le démonstrateur. Draft au niveau du démonstrateur à faire ?
