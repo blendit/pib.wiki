@@ -157,3 +157,11 @@ TODO IMPORTANT pour réunion #7 : il faut quoi, quand, comment pour le rapport d
 * WP5 : On a commencé à coder dans ~ toutes les directions. Echéance ? D'ici 3 semaines pour les features. Même si on peut les ajouter ensuite. Pas encore d'interface avec Blender.
 * WP6 : Rien
 * WP7 : Rien. Décider ce qu'on veut montrer durant le démonstrateur. Draft au niveau du démonstrateur à faire ?
+
+
+
+# Réunion #10 - 17/2
+* Crowd : avancement sur le calcul des champs de vitesse. La partie code pur est finie, reste à tester (tests unitaires + matplotlib) et améliorer. Nombre de branches en cours ? Une à merger bientôt. Interface pour blender ? Pas du tout envisagée pour le moment. Il reste à faire la partie qui permet de tout relier, ainsi que la construction du graphe et l'update. Pas d'interactions graphe / génération des vecteurs.
+* Crowd, modélisation : script qui prend une liste de points, qui crée le schéma dans blender, calculs pour juste générer les mouvements sur le schéma. Refusion avec l'autre bout de crowd ? Abandon de l'animation pour le moment, prend trop de temps, plus pour les artistes. Pb: marche va pas s'adapter à la vitesse du personnage, etc.
+* Env : à faire : interface avec Blender, avoir des vraies features qui représentent des trucs.
+* Notes : ca va pas du tout mais c'est pas de votre faute. Projet sur une année, bof ? "vraie souffrance", première année où je ne vis pas le projet. Pas de communication sur la mailing list. Découpage pas évident avec les branches. Même type de problèmes dans les autres groupes. Changement d'échelle : plus proche des ERC. Applications des mêmes choses : fiches de service : pour chaque semaine, indiquer combien d'heures vous avez passé sur tel ou tel WP. Etre capable de savoir qui a bossé sur quelle ou quelle partie. Document partagé. Case désignation : ce qu'on a fait. Déclaration des heures et validation par le chef de projet. Pour le premier semestre, on a décidé de très peu noter la partie code.
