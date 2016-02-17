@@ -165,3 +165,11 @@ TODO IMPORTANT pour réunion #7 : il faut quoi, quand, comment pour le rapport d
 * Crowd, modélisation : script qui prend une liste de points, qui crée le schéma dans blender, calculs pour juste générer les mouvements sur le schéma. Refusion avec l'autre bout de crowd ? Abandon de l'animation pour le moment, prend trop de temps, plus pour les artistes. Pb: marche va pas s'adapter à la vitesse du personnage, etc.
 * Env : à faire : interface avec Blender, avoir des vraies features qui représentent des trucs.
 * Notes : ca va pas du tout mais c'est pas de votre faute. Projet sur une année, bof ? "vraie souffrance", première année où je ne vis pas le projet. Pas de communication sur la mailing list. Découpage pas évident avec les branches. Même type de problèmes dans les autres groupes. Changement d'échelle : plus proche des ERC. Applications des mêmes choses : fiches de service : pour chaque semaine, indiquer combien d'heures vous avez passé sur tel ou tel WP. Etre capable de savoir qui a bossé sur quelle ou quelle partie. Document partagé. Case désignation : ce qu'on a fait. Déclaration des heures et validation par le chef de projet. Pour le premier semestre, on a décidé de très peu noter la partie code.
+
+## Work packages
+
+* **WP0: communication** (projet open source): Raphaël, Etienne, Johanna.
+* **WP4: foule:** Johanna, Dimitri, Victor, Pijus, Etienne.
+* **WP5: environnement:** Guillaume, Etienne, Raphaël, Benjamin.
+* **WP6: GUI:** Victor, Etienne, Raphael.
+* **WP7: demonstration:** (peut-être des utilisateurs de la communauté): Etienne, Dimitri, Johanna.
