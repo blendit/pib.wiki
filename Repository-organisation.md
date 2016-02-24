@@ -54,7 +54,7 @@ If everything is okay:
 The reviewed is the one who creates the PR.
 
 He has to:
-* Create the PR from his branch, compared to master (or other.. but generally master)
+* Create the PR.  Base: **master** (or other.. but generally master), compared to **new branch** 
 * In the description, put somewhere "#theissue"
 * Write every element which can be useful for the reviewer (elements for manual testings, code explanation if needed, ...)
 
