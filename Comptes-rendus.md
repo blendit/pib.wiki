@@ -174,3 +174,13 @@ TODO IMPORTANT pour réunion #7 : il faut quoi, quand, comment pour le rapport d
 * **WP5: environnement:** Guillaume, Etienne, Raphaël, Benjamin.
 * **WP6: GUI:** Victor, Etienne, Raphael.
 * **WP7: demonstration:** (peut-être des utilisateurs de la communauté): Etienne, Dimitri, Johanna.
+
+# Réunion #11 - 11/03
+Remise au point fiche de temps de travail
+* Nouvelles de l'évaluateur : plus tard.
+* **WP0** faire une MàJ du site web (related work par exemple [pour WP3, il y a le wiki])
+* **WP2** fini
+* **WP4** Victor : surtout la GUI, animation de foule un peu de côté ; Dimitri&Johanna : encore du code : minimisation d'énergie, il faut merger des branches, et définir l'environnement. Recoder les parties du graphe car trop complexe pour être utilisé de manière effective ? Etienne : on changera après mais ce qu'il faut est un truc fonctionnel. Prototype fonctionnel : voir à quel point il faut bidouiller avec blender. Pijus : il faut encore jouer avec le temps, petite animation qui marche (démo avec des vitesse constantes \o/)
+* **WP5** Ajout d'issues avec différentes priorités (d'abord CLI/GUI, puis textures, etc). Guillaume pour les villes : peut être remettre des routes dans les villes pour des soucis d'efficacité ou non ? Article un peu compliqué, recherche de bibliothèque externe (scipy).
+* **WP6** Victor : encore de la prise main, arrive bientôt à faire des paths aléatoires. Veut des demandes d'interfaces (boutons, champs, etc) (ergonomie ?). Ca serait bien que chaque groupe dessine son interface graphique. (Points de départ/arrivée ; polygones d'exclusion)
+* **WP7** démo : pas vraiment pensé encore, quelques démos d'interface
