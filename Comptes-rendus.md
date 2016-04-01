@@ -184,3 +184,10 @@ Remise au point fiche de temps de travail
 * **WP5** Ajout d'issues avec différentes priorités (d'abord CLI/GUI, puis textures, etc). Guillaume pour les villes : peut être remettre des routes dans les villes pour des soucis d'efficacité ou non ? Article un peu compliqué, recherche de bibliothèque externe (scipy).
 * **WP6** Victor : encore de la prise main, arrive bientôt à faire des paths aléatoires. Veut des demandes d'interfaces (boutons, champs, etc) (ergonomie ?). Ca serait bien que chaque groupe dessine son interface graphique. (Points de départ/arrivée ; polygones d'exclusion)
 * **WP7** démo : pas vraiment pensé encore, quelques démos d'interface
+
+# Réunion #12 01/04
+* **WP0** toujours faire MàJ du site web (d'ici à la semaine prochaine) + un paragraphe de résumé du projet (d'ici le **6/4**)
+* **WP4** foule débuguage du code ; Pijus : petit problème d'approximation : quelle précision doit-on donner ? attente des données du code.
+* **WP5** interface : en cours... grease pencil ; interface végétation : bientôt implémentation des modèles (Etienne) ; (Guillaume) essayer les villes, problèmes avec scipy pour intégrer les lignes de champs ; pas d'implémentation de textures pour le moment (au pire, on peut les faire à la main). plus important de faire les modèles. Routes droites + virages ok.
+* **WP6** redondance avec WP5 ; Victor : GUI pour foule, on avance tranquillement. Problème de plusieurs panneaux et formulaires
+* **WP7** pas commencé, à faire vite, Johanna doit commencer la semaine prochaine
